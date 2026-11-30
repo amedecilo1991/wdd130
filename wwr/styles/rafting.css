@@ -198,6 +198,174 @@ article {
     color: var(--accent1-color);
 }
 
+/* Contact Us Page: Company Info */
+.company-info {
+    text-align: center;
+    margin: 16px auto;
+    padding: 8px;
+}
+
+.company-info h1 {
+    margin-bottom: 8px;
+}
+
+.company-info p {
+    margin: 4px 0;
+    padding: 0;
+}
+
+/* Contact Us Page: Map + Form Two-Column Grid */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 24px;
+    align-items: start;
+    margin: 16px auto 28px;
+    padding: 0 16px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 340px;
+    border: none;
+    display: block;
+}
+
+/* Contact Us Page: Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-row label {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--accent1-color);
+    border-radius: 4px;
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+    color: var(--accent1-color);
+    background-color: var(--light-bg);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.radio-group {
+    border: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 6px 10px;
+    align-items: start;
+}
+
+.radio-group legend {
+    float: left;
+    width: 110px;
+    padding: 0;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.radio-group label {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.92rem;
+    cursor: pointer;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-left: 120px;
+    font-size: 0.9rem;
+}
+
+.contact-form button[type="submit"] {
+    margin-left: 120px;
+    padding: 10px 16px;
+    font-family: var(--body-font);
+    font-size: 0.95rem;
+    font-weight: bold;
+    color: var(--light-bg);
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.contact-form button[type="submit"]:hover {
+    background-color: var(--secondary-color);
+    color: var(--accent1-color);
+}
+
+/* Contact Us Page: Employee Profiles */
+.team-section {
+    margin: 24px auto;
+    padding: 16px;
+    text-align: center;
+    border: 1px solid #d9e2ec;
+    border-radius: 4px;
+    background-color: #f8fafc;
+}
+
+.team-section h2 {
+    margin: 0 0 16px;
+    text-align: center;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: start;
+}
+
+.team-grid figure {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-grid img {
+    width: 100%;
+    max-width: 200px;
+    height: 160px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    border-radius: 4px;
+}
+
+.team-grid figcaption {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: var(--accent1-color);
+}
+
 /* Footer: Content + social media links arranged horizontally on the right */
 footer {
     display: grid;

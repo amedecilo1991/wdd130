@@ -36,29 +36,69 @@
         <div class="contact-grid">
             <div class="map-container">
                 <iframe 
-                    src="<iframe src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3239044.840542694!2d-121.37192132766155!3d37.552007283437554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s123%20Main%20River%20Street%20Kolob%2C%20California!5e0!3m2!1sen!2sph!4v1796046338322!5m2!1sen!2sph" width="600" height="450" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>" 
+                    src="https://www.google.com/maps/embed?pb=!1m16!1m12!1m3!1d3239044.840542694!2d-121.37192132766155!3d37.552007283437554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!2m1!1s123%20Main%20River%20Street%20Kolob%2C%20California!5e0!3m2!1sen!2sph!4v1796046338322!5m2!1sen!2sph" 
                     width="400" 
                     height="350" 
                     allowfullscreen="" 
                     loading="lazy" 
-                    referrerpolicy="no-referrer-when-downgrade">
+                    referrerpolicy="strict-origin-when-cross-origin">
                 </iframe>
             </div>
+
+            <form class="contact-form" action="#" method="post">
+                <div class="form-row">
+                    <label for="fullname">Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Your full name" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                </div>
+
+                <fieldset class="radio-group">
+                    <legend>Message Purpose</legend>
+                    <label for="purpose-general">
+                        <input type="radio" id="purpose-general" name="purpose" value="General Inquiry" required>
+                        General Inquiry
+                    </label>
+                    <label for="purpose-reservation">
+                        <input type="radio" id="purpose-reservation" name="purpose" value="Reservation Question">
+                        Reservation Question
+                    </label>
+                    <label for="purpose-suggestion">
+                        <input type="radio" id="purpose-suggestion" name="purpose" value="Website Suggestion">
+                        Website Suggestion
+                    </label>
+                </fieldset>
+
+                <div class="form-row">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="checkbox-row">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
         </div>
 
         <section class="team-section">
             <h2>We Are Here to Serve You</h2>
             <div class="team-grid">
                 <figure>
-                    <img src="mayalin.jpg" alt="Maya Lin, Lead River Guide">
+                    <img src="images/mayalin.jpg" alt="Maya Lin, Lead River Guide">
                     <figcaption>Maya Lin — Lead River Guide</figcaption>
                 </figure>
                 <figure>
-                    <img src="carlosrivera.jpg" alt="Carlos Rivera, Trip and Reservation Coordinator">
+                    <img src="images/carlosrivera.jpg" alt="Carlos Rivera, Trip and Reservation Coordinator">
                     <figcaption>Carlos Rivera — Trip &amp; Reservation Coordinator</figcaption>
                 </figure>
                 <figure>
-                    <img src="elenavance.jpg" alt="Elena Vance, Guest Experience Manager">
+                    <img src="images/elenavance.jpg" alt="Elena Vance, Guest Experience Manager">
                     <figcaption>Elena Vance — Guest Experience Manager</figcaption>
                 </figure>
             </div>

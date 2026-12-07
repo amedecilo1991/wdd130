@@ -24,10 +24,10 @@ header,
 main,
 footer {
     width: 840px;
+    max-width: 100%;
     margin: 0 auto;
 }
 
-/* Header: CSS Grid layout (logo + nav) with white background */
 header {
     display: grid;
     grid-template-columns: 120px 1fr;
@@ -43,17 +43,9 @@ header img {
     display: block;
 }
 
-/* Nav: CSS Flexbox using the .navigation list pattern */
-nav {
-    margin: 0;
-    padding: 0;
-}
-
 .navigation {
     display: flex;
     list-style: none;
-    margin: 0;
-    padding: 0;
 }
 
 .navigation li {
@@ -89,7 +81,6 @@ article {
     padding: 8px;
 }
 
-/* Hero Section */
 .hero {
     position: relative;
     margin: 0;
@@ -119,7 +110,6 @@ article {
     left: 20px;
     right: 20px;
     background-color: var(--overlay-bg);
-    color: var(--accent1-color);
     border-radius: 4px;
     padding: 12px 16px;
     margin: 0;
@@ -139,7 +129,6 @@ article {
     border-radius: 4px;
 }
 
-/* History Section: Heading on top, 3 columns below (text, image, text) */
 .history {
     display: grid;
     grid-template-columns: 1fr auto 1fr;
@@ -147,7 +136,8 @@ article {
     gap: 16px;
 }
 
-.history h2 {
+.history h2,
+.adventures h2 {
     grid-column: 1 / -1;
     text-align: center;
 }
@@ -164,7 +154,6 @@ article {
     border-radius: 4px;
 }
 
-/* Adventures Section: Heading on top, 5 figures horizontally */
 .adventures {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -172,12 +161,8 @@ article {
     text-align: center;
 }
 
-.adventures h2 {
-    grid-column: 1 / -1;
-    text-align: center;
-}
-
-.adventures figure {
+.adventures figure,
+.team-grid figure {
     margin: 0;
     display: flex;
     flex-direction: column;
@@ -195,14 +180,42 @@ article {
 .adventures figcaption {
     margin-top: 6px;
     font-size: 0.9rem;
-    color: var(--accent1-color);
 }
 
-/* Contact Us Page: Company Info */
+.purpose-offerings,
+.newsletter {
+    margin: 24px auto;
+    padding: 0;
+}
+
+.purpose-offerings img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    display: block;
+}
+
+.newsletter button[type="submit"],
+.newsletter input[type="submit"] {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background-color: var(--primary-color);
+    color: var(--light-bg);
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.newsletter button[type="submit"]:hover,
+.newsletter input[type="submit"]:hover {
+    opacity: 0.9;
+}
+
 .company-info {
     text-align: center;
     margin: 16px auto;
-    padding: 8px;
 }
 
 .company-info h1 {
@@ -214,7 +227,6 @@ article {
     padding: 0;
 }
 
-/* Contact Us Page: Map + Form Two-Column Grid */
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1.2fr;
@@ -231,7 +243,6 @@ article {
     display: block;
 }
 
-/* Contact Us Page: Form */
 .contact-form {
     display: flex;
     flex-direction: column;
@@ -245,7 +256,8 @@ article {
     gap: 10px;
 }
 
-.form-row label {
+.form-row label,
+.radio-group legend {
     font-weight: bold;
     font-size: 0.95rem;
 }
@@ -281,8 +293,6 @@ article {
     float: left;
     width: 110px;
     padding: 0;
-    font-weight: bold;
-    font-size: 0.95rem;
 }
 
 .radio-group label {
@@ -294,16 +304,19 @@ article {
     cursor: pointer;
 }
 
+.checkbox-row,
+.contact-form button[type="submit"] {
+    margin-left: 120px;
+}
+
 .checkbox-row {
     display: flex;
     align-items: center;
     gap: 8px;
-    margin-left: 120px;
     font-size: 0.9rem;
 }
 
 .contact-form button[type="submit"] {
-    margin-left: 120px;
     padding: 10px 16px;
     font-family: var(--body-font);
     font-size: 0.95rem;
@@ -320,7 +333,6 @@ article {
     color: var(--accent1-color);
 }
 
-/* Contact Us Page: Employee Profiles */
 .team-section {
     margin: 24px auto;
     padding: 16px;
@@ -332,7 +344,6 @@ article {
 
 .team-section h2 {
     margin: 0 0 16px;
-    text-align: center;
 }
 
 .team-grid {
@@ -340,13 +351,6 @@ article {
     grid-template-columns: repeat(3, 1fr);
     gap: 16px;
     align-items: start;
-}
-
-.team-grid figure {
-    margin: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
 }
 
 .team-grid img {
@@ -364,40 +368,6 @@ article {
     margin-top: 8px;
     font-size: 0.9rem;
     font-weight: bold;
-    color: var(--accent1-color);
-}
-
-footer {
-    display: grid;
-    grid-template-columns: 1fr auto;
-    align-items: center;
-    background-color: var(--accent2-color);
-    padding: 12px 16px;
-}
-
-footer p {
-    margin: 0;
-    padding: 0;
-    text-align: center;
-}
-
-.socialmedia {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 0;
-    padding: 0;
-}
-
-.socialmedia a {
-    text-decoration: none;
-    display: inline-flex;
-}
-
-.socialmedia img {
-    width: 32px;
-    height: auto;
-    display: block;
 }
 
 .trips-table {
@@ -430,38 +400,33 @@ footer p {
     background-color: #f8fafc;
 }
 
-main > section,
-.purpose-offerings,
-.newsletter {
-    width: 840px;
-    max-width: 100%;
-    margin: 24px auto;
+footer {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    background-color: var(--accent2-color);
+    padding: 12px 16px;
+}
+
+footer p {
+    margin: 0;
     padding: 0;
-    box-sizing: border-box;
+    text-align: center;
 }
 
-.purpose-offerings img,
-main > section img {
-    width: 100%;
-    height: 130px;
-    object-fit: cover;
+.socialmedia {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.socialmedia a {
+    text-decoration: none;
+    display: inline-flex;
+}
+
+.socialmedia img {
+    width: 32px;
+    height: auto;
     display: block;
-}
-
-.newsletter button[type="submit"],
-.newsletter input[type="submit"] {
-    margin-top: 12px;
-    padding: 10px 20px;
-    background-color: var(--primary-color, #1d4e5f);
-    color: #ffffff;
-    border: none;
-    border-radius: 4px;
-    font-size: 1rem;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.newsletter button[type="submit"]:hover,
-.newsletter input[type="submit"]:hover {
-    opacity: 0.9;
 }

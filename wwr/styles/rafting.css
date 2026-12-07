@@ -400,3 +400,15 @@ footer p {
     height: auto;
     display: block;
 }
+
+.trips-table th,
+.trips-table td {
+    text-align: center;
+}
+
+.trips-table th:nth-child(1),
+.trips-table td:nth-child(1),
+.trips-table th:nth-child(2),
+.trips-table td:nth-child(2) {
+    text-align: left;
+}

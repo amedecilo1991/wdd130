@@ -448,3 +448,8 @@ main > section img {
     object-fit: cover;
     display: block;
 }
+
+.hero article h2 {
+    font-size: 1.05rem;
+    margin-bottom: 4px;
+}

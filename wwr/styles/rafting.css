@@ -430,6 +430,7 @@ footer p {
     background-color: #f8fafc;
 }
 
+
 main > section,
 .purpose-offerings,
 .newsletter {
@@ -447,4 +448,3 @@ main > section img {
     object-fit: cover;
     display: block;
 }
-

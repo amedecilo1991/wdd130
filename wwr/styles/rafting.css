@@ -367,7 +367,6 @@ article {
     color: var(--accent1-color);
 }
 
-/* Footer: Content + social media links arranged horizontally on the right */
 footer {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -429,4 +428,22 @@ footer p {
 
 .trips-table tbody tr {
     background-color: #f8fafc;
+}
+
+main > section,
+.purpose-offerings,
+.newsletter {
+    width: 840px;
+    max-width: 100%;
+    margin: 24px auto;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.purpose-offerings img,
+main > section img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    display: block;
 }
